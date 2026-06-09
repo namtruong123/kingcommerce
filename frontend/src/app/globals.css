@@ -1,0 +1,527 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&subset=vietnamese&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #f5f7fb;
+    --foreground: #0f172a;
+    --card: #ffffff;
+    --card-foreground: #0f172a;
+    --popover: #ffffff;
+    --popover-foreground: #0f172a;
+    --primary: #4169e1;
+    --primary-foreground: #ffffff;
+    --secondary: #1e293b;
+    --secondary-foreground: #f8fafc;
+    --muted: #e2e8f0;
+    --muted-foreground: #64748b;
+    --accent: #ff9418;
+    --accent-foreground: #111827;
+    --destructive: #ef4444;
+    --destructive-foreground: #f8fafc;
+    --border: #e2e8f0;
+    --input: #e2e8f0;
+    --ring: #4169e1;
+    --font-sans: "Montserrat", "Segoe UI", Arial, sans-serif;
+    --font-display: "Montserrat", "Segoe UI", Arial, sans-serif;
+    --radius-control: 0.75rem;
+    --radius-card: 1rem;
+    --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.08);
+    --shadow-lifted: 0 18px 44px rgba(30, 64, 175, 0.12);
+    --motion-fast: 160ms;
+    --motion-base: 220ms;
+    --motion-slow: 360ms;
+  }
+
+  .dark {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --card: #1e293b;
+    --card-foreground: #f8fafc;
+    --popover: #1e293b;
+    --popover-foreground: #f8fafc;
+    --primary: #6686f5;
+    --primary-foreground: #ffffff;
+    --secondary: #1e293b;
+    --secondary-foreground: #f8fafc;
+    --muted: #475569;
+    --muted-foreground: #1e293b;
+    --accent: #f97316;
+    --accent-foreground: #000000;
+    --destructive: #7f1d1d;
+    --destructive-foreground: #f8fafc;
+    --border: #475569;
+    --input: #475569;
+    --ring: #1e293b;
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.28);
+    --shadow-lifted: 0 18px 44px rgba(0, 0, 0, 0.34);
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-feature-settings: "kern";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .mofii-display {
+    font-family: "Lora", var(--font-sans);
+    font-optical-sizing: auto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--foreground);
+  }
+
+  h1 {
+    font-weight: 700;
+  }
+
+  h2,
+  h3 {
+    font-weight: 600;
+  }
+
+  :where(h1, h2, h3, h4, h5, h6).font-black,
+  :where(h1, h2, h3, h4, h5, h6).font-extrabold {
+    font-weight: 700;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    letter-spacing: 0;
+  }
+
+  ::selection {
+    background: #4169e1;
+    color: #ffffff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgba(65, 105, 225, 0.28);
+    outline-offset: 2px;
+  }
+
+  @keyframes marquee-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .marquee-track {
+    animation: marquee-left 28s linear infinite;
+  }
+
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+
+  .technical-html-content p {
+    margin: 0 0 12px;
+    font-weight: 600;
+    color: #0f172a;
+  }
+
+  .technical-html-content figure {
+    margin: 0;
+    width: 100%;
+  }
+
+  .technical-html-content figure.table {
+    overflow-x: auto;
+  }
+
+  .technical-html-content table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+  }
+
+  .technical-html-content tbody tr:nth-child(odd) {
+    background: #f8fafc;
+  }
+
+  .technical-html-content td,
+  .technical-html-content th {
+    border: 1px solid #e2e8f0;
+    padding: 10px 12px;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  .technical-html-content td:first-child,
+  .technical-html-content th:first-child {
+    width: 40%;
+    font-weight: 600;
+    color: #334155;
+  }
+
+  .technical-html-content strong {
+    font-weight: 600;
+  }
+
+  .product-rich-content ul,
+  .technical-html-content ul {
+    list-style: disc;
+    margin: 12px 0;
+    padding-left: 24px;
+  }
+
+  .product-rich-content ol,
+  .technical-html-content ol {
+    list-style: decimal;
+    margin: 12px 0;
+    padding-left: 24px;
+  }
+
+  .product-rich-content li,
+  .technical-html-content li {
+    margin: 4px 0;
+    padding-left: 4px;
+  }
+
+  .product-rich-content li::marker,
+  .technical-html-content li::marker {
+    color: #0f172a;
+    font-size: 0.9em;
+  }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .site-surface {
+    background: #ffffff;
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  }
+
+  .site-control {
+    border-radius: 0.875rem;
+    border: 1px solid #dbe3ef;
+    background: #ffffff;
+    transition: border-color var(--motion-fast), box-shadow var(--motion-fast), transform var(--motion-fast);
+  }
+
+  .site-control:hover {
+    border-color: rgba(65, 105, 225, 0.42);
+    box-shadow: 0 10px 24px rgba(65, 105, 225, 0.08);
+  }
+
+  .site-link-ring {
+    position: relative;
+  }
+
+  .site-link-ring::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0.75rem;
+    bottom: 0.25rem;
+    height: 2px;
+    border-radius: 999px;
+    background: currentColor;
+    opacity: 0;
+    transform: scaleX(0.4);
+    transition: opacity var(--motion-fast), transform var(--motion-fast);
+  }
+
+  .site-link-ring:hover::after {
+    opacity: 0.35;
+    transform: scaleX(1);
+  }
+
+  .site-nav-link {
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .site-nav-link-active::after {
+    content: "";
+    position: absolute;
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 0.15rem;
+    height: 2px;
+    border-radius: 999px;
+    background: #ffffff;
+    opacity: 0.9;
+  }
+
+  .product-card-unified {
+    min-width: 0;
+    contain: layout paint;
+  }
+
+  .product-card-media {
+    background: linear-gradient(180deg, #ffffff 0%, #ffffff 72%, #f8fafc 100%);
+  }
+
+  .product-card-body {
+    min-height: 0;
+  }
+
+  .product-card-title,
+  .product-card-spec {
+    overflow-wrap: anywhere;
+  }
+
+  .product-card-price {
+    letter-spacing: 0;
+  }
+
+  .product-card-cta {
+    min-height: 2.5rem;
+  }
+
+  .pagination,
+  [data-pagination] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .pagination :where(a, button),
+  [data-pagination] :where(a, button) {
+    min-width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.875rem;
+    border: 1px solid #dbe3ef;
+    background: #ffffff;
+    color: #0f172a;
+    font-weight: 600;
+    transition: border-color var(--motion-fast), box-shadow var(--motion-fast), transform var(--motion-fast);
+  }
+
+  .pagination :where(a, button):hover,
+  [data-pagination] :where(a, button):hover {
+    border-color: rgba(65, 105, 225, 0.45);
+    box-shadow: 0 10px 24px rgba(65, 105, 225, 0.1);
+    transform: translateY(-1px);
+  }
+
+  .filter-dropdown,
+  [data-filter-dropdown] {
+    position: relative;
+    z-index: 30;
+  }
+
+  .filter-dropdown :where(button, a, label),
+  [data-filter-dropdown] :where(button, a, label) {
+    min-height: 2.5rem;
+  }
+
+  .admin-shell {
+    font-family: var(--font-sans);
+  }
+
+  .admin-shell :where(h1, h2, h3, h4, h5, h6) {
+    font-weight: 600 !important;
+    letter-spacing: 0 !important;
+  }
+
+  .admin-shell :where(h1).font-black,
+  .admin-shell :where(h1).font-extrabold,
+  .admin-shell :where(h2).font-black,
+  .admin-shell :where(h2).font-extrabold,
+  .admin-shell :where(h3).font-black,
+  .admin-shell :where(h3).font-extrabold,
+  .admin-shell :where(h4).font-black,
+  .admin-shell :where(h4).font-extrabold {
+    font-weight: 600 !important;
+  }
+
+  .admin-shell :where(.font-black, .font-extrabold) {
+    font-weight: 600 !important;
+  }
+
+  .admin-shell :where(.font-bold) {
+    font-weight: 600 !important;
+  }
+
+  .admin-shell :where(.text-2xl, .text-3xl, .text-4xl, .text-5xl) {
+    letter-spacing: 0 !important;
+  }
+}
+
+.admin-shell {
+  font-weight: 400;
+}
+
+.admin-shell h1,
+.admin-shell h2,
+.admin-shell h3,
+.admin-shell h4,
+.admin-shell h5,
+.admin-shell h6 {
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+}
+
+.admin-shell .font-black,
+.admin-shell .font-extrabold {
+  font-weight: 600 !important;
+}
+
+.admin-shell .font-bold {
+  font-weight: 500 !important;
+}
+
+.admin-shell .font-semibold {
+  font-weight: 500 !important;
+}
+
+.admin-shell .font-medium {
+  font-weight: 400 !important;
+}
+
+.admin-shell button.font-black,
+.admin-shell button.font-extrabold,
+.admin-shell .btn.font-black,
+.admin-shell .btn.font-extrabold {
+  font-weight: 600 !important;
+}
+
+body {
+  font-weight: 400;
+}
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+}
+
+body .font-medium {
+  font-weight: 400 !important;
+}
+
+body .font-semibold {
+  font-weight: 500 !important;
+}
+
+body .font-bold {
+  font-weight: 500 !important;
+}
+
+body .font-extrabold,
+body .font-black {
+  font-weight: 600 !important;
+}
+
+body button.font-extrabold,
+body button.font-black,
+body a.font-extrabold,
+body a.font-black {
+  font-weight: 600 !important;
+}
+
+@media (max-width: 767px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+    scroll-padding-bottom: 96px;
+  }
+
+  main {
+    overflow-x: hidden;
+  }
+
+  img,
+  video,
+  canvas,
+  iframe {
+    max-width: 100%;
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: rgba(65, 105, 225, 0.14);
+    touch-action: manipulation;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+
+  .product-rich-content table,
+  .technical-content,
+  .technical-html-content table {
+    min-width: 560px;
+  }
+
+  .product-rich-content figure,
+  .technical-html-content figure,
+  .product-rich-content .table,
+  .technical-html-content .table {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .product-card-unified {
+    border-radius: 1rem;
+  }
+
+  .product-card-media {
+    min-height: 148px;
+  }
+
+  .product-card-body {
+    padding: 0.625rem;
+  }
+
+  .product-card-title {
+    min-height: 2.15rem;
+  }
+
+  .product-card-spec {
+    min-height: 1.55rem;
+  }
+
+  footer#layout-footer {
+    margin-bottom: 5.75rem;
+  }
+}

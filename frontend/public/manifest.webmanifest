@@ -1,0 +1,25 @@
+{
+  "name": "Huy Phat Electronics",
+  "short_name": "Huy Phat",
+  "description": "Phu kien, cap, hub, KVM va thiet bi ket noi chinh hang",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#4169e1",
+  "icons": [
+    {
+      "src": "/images/hp-electronics-logo-transparent.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/hp-electronics-logo-transparent.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

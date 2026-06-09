@@ -1,0 +1,19 @@
+MSBuild version 17.9.8+b34f75857 for .NET
+  Determining projects to restore...
+d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj : warning NU1603: KingCommerce.API depends on Asp.Versioning.Mvc (>= 6.1.1) but Asp.Versioning.Mvc 6.1.1 was not found. An approximate best match of Asp.Versioning.Mvc 6.2.0 was resolved.
+  All projects are up-to-date for restore.
+d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj : warning NU1603: KingCommerce.API depends on Asp.Versioning.Mvc (>= 6.1.1) but Asp.Versioning.Mvc 6.1.1 was not found. An approximate best match of Asp.Versioning.Mvc 6.2.0 was resolved.
+d:\KingMaster\backend\KingCommerce.API\Controllers\AdminProductsController.cs(72,21): warning CS8601: Possible null reference assignment. [d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj]
+d:\KingMaster\backend\KingCommerce.API\Controllers\AdminProductsController.cs(165,25): warning CS8601: Possible null reference assignment. [d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj]
+  KingCommerce.API -> d:\KingMaster\backend\KingCommerce.API\bin\Debug\net8.0\KingCommerce.API.dll
+
+Build succeeded.
+
+d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj : warning NU1603: KingCommerce.API depends on Asp.Versioning.Mvc (>= 6.1.1) but Asp.Versioning.Mvc 6.1.1 was not found. An approximate best match of Asp.Versioning.Mvc 6.2.0 was resolved.
+d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj : warning NU1603: KingCommerce.API depends on Asp.Versioning.Mvc (>= 6.1.1) but Asp.Versioning.Mvc 6.1.1 was not found. An approximate best match of Asp.Versioning.Mvc 6.2.0 was resolved.
+d:\KingMaster\backend\KingCommerce.API\Controllers\AdminProductsController.cs(72,21): warning CS8601: Possible null reference assignment. [d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj]
+d:\KingMaster\backend\KingCommerce.API\Controllers\AdminProductsController.cs(165,25): warning CS8601: Possible null reference assignment. [d:\KingMaster\backend\KingCommerce.API\KingCommerce.API.csproj]
+    4 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.60
